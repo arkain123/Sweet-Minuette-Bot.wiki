@@ -1,8 +1,10 @@
-# **Sweet Minuette Wiki**
+ **Sweet Minuette Wiki**
 
 ***
-## Модули
-### **botcommands**
+# Модули
+## **botcommands**
+
+### botcommands.hello
 
 /hello - возвращает сообщение "world"
 
@@ -21,6 +23,8 @@
 `09:00:31 LOG:	arkain123 used /hello`
 
 ***
+
+### botcommands.roll
 
 /roll {*, dice} - возвращает результат прокидывания кубика. Максимальный размер кубика берется за dice. Разрешается передавать несколько параметров dice
 
@@ -60,7 +64,9 @@
 
 ***
 
-### debug
+## debug
+
+### debug.ping
 
 /ping - возвращает информацию о подключенных модулях. В консоль показывает результат работы console_out
 
@@ -88,6 +94,8 @@
 
 ***
 
+### debug.load
+
 /load {extension} - подгружает extension в бота
 
 `>/load controller.debug` - пример использования
@@ -113,6 +121,8 @@
 
 ***
 
+### debug.unload
+
 /unload {extension} - выгружает extension из бота
 
 `>/unload controller.debug` - пример использования
@@ -137,6 +147,8 @@
 ![изображение](https://github.com/arkain123/Sweet-Minuette-Bot/assets/90475819/feb730e0-5331-47b7-8c1b-c2107115c585)
 
 ***
+
+### debug.reload
 
 /reload {extension} - перезагружает {extension}
 
@@ -164,9 +176,9 @@
 
 
 
-### testing
-### events
-### mafia
-### eastereggs
-### classes
-### console_out
+## testing
+## events
+## mafia
+## eastereggs
+## classes
+## console_out
