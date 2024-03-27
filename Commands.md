@@ -174,9 +174,65 @@
 
 ***
 
-
-
 ## testing
+
+### testing.embedtest
+
+/embedtest - показывает пример работы классов embed из classes
+
+`>/embedtest` - пример использования
+
+Код:
+
+    async def embedtest(self, ctx):
+        view = Button()
+        embed = disnake.Embed(
+            title=f"Embed title",
+            description=f"description",
+            color=0xfffff
+        )
+        await ctx.send(embed=embed, view=view)
+        log(f"{ctx.author.name} used /embedtest")
+        await view.wait()
+
+        if view.value is None:
+            await ctx.send("Кнопки не нажаты")
+        elif view.value:
+            await ctx.send("Зелёная кнопка нажата")
+        else:
+            await ctx.send("Красная кнопка нажата")
+
+![изображение](https://github.com/arkain123/Sweet-Minuette-Bot/assets/90475819/b536306d-2311-4861-ad91-029a53fd93fb)
+
+Консольный вывод:
+
+`09:28:05 LOG:   arkain123 used /embedtest`
+
+***
+
+### testing.dropdowntest
+
+/dropdowntest - показывает пример работы классов dropdown из classes
+
+`>/dropdowntest` - пример использования
+
+Код:
+
+    async def dropdowntest(self, ctx):
+        log(f"{ctx.author.name} used /dropdowntest")
+        await ctx.send("Выберите, что желаете заказать:", view=DropdownView())
+
+![изображение](https://github.com/arkain123/Sweet-Minuette-Bot/assets/90475819/aae6b2af-6e11-47a3-b756-179dd996499a)
+
+Консольный вывод:
+
+`09:28:05 LOG:   arkain123 used /dropdowntest`
+
+***
+
+
+
+
 ## events
 ## mafia
 ## eastereggs
